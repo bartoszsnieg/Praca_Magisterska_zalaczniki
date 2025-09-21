@@ -1,0 +1,30 @@
+{
+    "Starting": [
+        {
+            "x": 2.5,
+            "y": 400,
+            "speed": 100
+        },
+        {
+            "x": 125,
+            "y": 1400,
+            "speed": 100
+        }
+    ],
+    "Landing": [
+        {
+            "x": -10,
+            "y": 0,
+            "speed": 0
+        }
+    ],
+    "Limits": {
+        "max_speed": 3000,
+        "max_ang": 45
+    },
+    "rocket_data": {
+        "ft":3000,
+        "m":50.0,
+        "trans_speed":100
+    }
+}
